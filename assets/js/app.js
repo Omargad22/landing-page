@@ -9,7 +9,7 @@ const menuData = [
         category: 'main',
         price: 45,
         description: 'كبسة دجاج مع الأرز البسمتي المعطر بالزعفران والمكسرات',
-        image: 'assets/images/kabsa_dish_1769853305923.png'
+        image: 'assets/images/kabsa_1771195451826.png'
     },
     {
         id: 2,
@@ -17,7 +17,7 @@ const menuData = [
         category: 'main',
         price: 65,
         description: 'مندي لحم طري مع الأرز الأصفر المدخن واللوز',
-        image: 'assets/images/mandi_dish_1769853320453.png'
+        image: 'assets/images/mandi_1771195467688.png'
     },
     {
         id: 3,
@@ -25,7 +25,7 @@ const menuData = [
         category: 'main',
         price: 25,
         description: 'شاورما دجاج أو لحم طازجة مع الخضار والصلصات',
-        image: 'assets/images/shawarma_dish_1769853335948.png'
+        image: 'assets/images/shawarma_1771195300492.png'
     },
     {
         id: 4,
@@ -33,7 +33,7 @@ const menuData = [
         category: 'main',
         price: 85,
         description: 'مشاوي مشكلة من الدجاج واللحم والكفتة مع الخضار المشوية',
-        image: 'assets/images/mixed_grill_1769854585342.png'
+        image: 'assets/images/mixed_grill_1771195312707.png'
     },
     {
         id: 5,
@@ -41,7 +41,7 @@ const menuData = [
         category: 'main',
         price: 50,
         description: 'مقلوبة دجاج مع الأرز والباذنجان والقرنبيط',
-        image: 'assets/images/maqluba_1769854599420.png'
+        image: 'assets/images/maqluba_1771195325757.png'
     },
     {
         id: 6,
@@ -49,7 +49,7 @@ const menuData = [
         category: 'main',
         price: 42,
         description: 'صدور دجاج مشوية مع الأعشاب والأرز والخضار',
-        image: 'assets/images/grilled_chicken_1769854684408.png'
+        image: 'assets/images/grilled_chicken_1771195340485.png'
     },
     {
         id: 7,
@@ -57,7 +57,7 @@ const menuData = [
         category: 'main',
         price: 48,
         description: 'برياني دجاج هندي معطر بالبهارات والزعفران',
-        image: 'assets/images/maqluba_1769854599420.png'
+        image: 'assets/images/biryani_1771195353379.png'
     },
     {
         id: 8,
@@ -65,7 +65,7 @@ const menuData = [
         category: 'main',
         price: 75,
         description: 'ريش غنم مشوية مع إكليل الجبل والبطاطس المحمرة',
-        image: 'assets/images/mixed_grill_1769854585342.png'
+        image: 'assets/images/lamb_chops_1771195367949.png'
     },
 
     // Appetizers
@@ -75,7 +75,7 @@ const menuData = [
         category: 'appetizer',
         price: 15,
         description: 'حمص كريمي مع زيت الزيتون والبهارات وخبز ساخن',
-        image: 'assets/images/hummus_dish_1769853352686.png'
+        image: 'assets/images/hummus_1771196644277.png'
     },
     {
         id: 10,
@@ -83,7 +83,7 @@ const menuData = [
         category: 'appetizer',
         price: 18,
         description: 'فلافل مقرمشة مع الخضار الطازجة والطحينة',
-        image: 'assets/images/falafel_dish_1769853366881.png'
+        image: 'assets/images/falafel_1771196657792.png'
     },
     {
         id: 11,
@@ -91,7 +91,7 @@ const menuData = [
         category: 'appetizer',
         price: 16,
         description: 'بابا غنوج كريمي مع الباذنجان المدخن والطحينة',
-        image: 'assets/images/baba_ghanoush_1769854640552.png'
+        image: 'assets/images/baba_ghanoush_1771196670730.png'
     },
     {
         id: 12,
@@ -99,7 +99,7 @@ const menuData = [
         category: 'appetizer',
         price: 22,
         description: 'سمبوسك مقرمش محشي باللحم أو الجبن',
-        image: 'assets/images/sambousek_1769854654202.png'
+        image: 'assets/images/sambousek_1771196687236.png'
     },
     {
         id: 13,
@@ -107,7 +107,7 @@ const menuData = [
         category: 'appetizer',
         price: 28,
         description: 'كبة مقلية محشوة باللحم مع صلصة اللبن',
-        image: 'assets/images/kibbeh_1769854670786.png'
+        image: 'assets/images/kibbeh_1771196700985.png'
     },
     {
         id: 14,
@@ -115,7 +115,7 @@ const menuData = [
         category: 'appetizer',
         price: 24,
         description: 'ورق عنب محشي بالأرز واللحم والتوابل',
-        image: 'assets/images/sambousek_1769854654202.png'
+        image: 'assets/images/grape_leaves_1771196715924.png'
     },
 
     // Salads
@@ -125,7 +125,7 @@ const menuData = [
         category: 'salad',
         price: 18,
         description: 'سلطة تبولة طازجة بالبقدونس والطماطم والبرغل',
-        image: 'assets/images/tabbouleh_1769854613293.png'
+        image: 'assets/images/tabbouleh.svg'
     },
     {
         id: 16,
@@ -133,7 +133,7 @@ const menuData = [
         category: 'salad',
         price: 20,
         description: 'سلطة فتوش مع الخضار المشكلة والخبز المحمص',
-        image: 'assets/images/fattoush_1769854626923.png'
+        image: 'assets/images/fattoush.svg'
     },
     {
         id: 17,
@@ -141,7 +141,7 @@ const menuData = [
         category: 'salad',
         price: 22,
         description: 'سلطة يونانية بالجبنة البيضاء والزيتون الأسود',
-        image: 'assets/images/baba_ghanoush_1769854640552.png'
+        image: 'assets/images/greek_salad.svg'
     },
     {
         id: 18,
@@ -149,7 +149,7 @@ const menuData = [
         category: 'salad',
         price: 25,
         description: 'سلطة سيزر مع الدجاج المشوي وصلصة السيزر',
-        image: 'assets/images/grilled_chicken_1769854684408.png'
+        image: 'assets/images/caesar_salad.svg'
     },
 
     // Beverages
@@ -159,7 +159,7 @@ const menuData = [
         category: 'beverage',
         price: 12,
         description: 'عصير برتقال طبيعي طازج من البرتقال الطازج',
-        image: 'assets/images/hero_background_1769853292443.png'
+        image: 'assets/images/orange_juice.svg'
     },
     {
         id: 20,
@@ -167,7 +167,7 @@ const menuData = [
         category: 'beverage',
         price: 14,
         description: 'عصير مانجو استوائي منعش',
-        image: 'assets/images/hero_background_1769853292443.png'
+        image: 'assets/images/mango_juice.svg'
     },
     {
         id: 21,
@@ -175,7 +175,7 @@ const menuData = [
         category: 'beverage',
         price: 10,
         description: 'ليموناضة منعشة بالنعناع الطازج',
-        image: 'assets/images/hero_background_1769853292443.png'
+        image: 'assets/images/lemon_mint.svg'
     },
     {
         id: 22,
@@ -183,7 +183,7 @@ const menuData = [
         category: 'beverage',
         price: 8,
         description: 'شاي عربي تقليدي بالنعناع الطازج',
-        image: 'assets/images/hero_background_1769853292443.png'
+        image: 'assets/images/tea_mint.svg'
     },
     {
         id: 23,
@@ -191,7 +191,7 @@ const menuData = [
         category: 'beverage',
         price: 10,
         description: 'قهوة عربية أصيلة بنكهة الهيل',
-        image: 'assets/images/hero_background_1769853292443.png'
+        image: 'assets/images/arabic_coffee.svg'
     },
     {
         id: 24,
@@ -199,7 +199,7 @@ const menuData = [
         category: 'beverage',
         price: 15,
         description: 'كابتشينو إيطالي فاخر',
-        image: 'assets/images/kunafa_dessert_1769853381817.png'
+        image: 'assets/images/cappuccino.svg'
     },
 
     // Desserts
@@ -209,7 +209,7 @@ const menuData = [
         category: 'dessert',
         price: 20,
         description: 'كنافة ذهبية مع الجبن والقطر والفستق الحلبي',
-        image: 'assets/images/kunafa_dessert_1769853381817.png'
+        image: 'assets/images/kunafa.svg'
     },
     {
         id: 26,
@@ -217,7 +217,7 @@ const menuData = [
         category: 'dessert',
         price: 18,
         description: 'بقلاوة محشوة بالفستق والعسل',
-        image: 'assets/images/kunafa_dessert_1769853381817.png'
+        image: 'assets/images/baklava.svg'
     }
 ];
 
