@@ -125,7 +125,7 @@ const menuData = [
         category: 'salad',
         price: 18,
         description: 'سلطة تبولة طازجة بالبقدونس والطماطم والبرغل',
-        image: 'assets/images/tabbouleh.svg'
+        image: 'assets/images/tabbouleh.jpg'
     },
     {
         id: 16,
@@ -133,7 +133,7 @@ const menuData = [
         category: 'salad',
         price: 20,
         description: 'سلطة فتوش مع الخضار المشكلة والخبز المحمص',
-        image: 'assets/images/fattoush.svg'
+        image: 'assets/images/fattoush.jpg'
     },
     {
         id: 17,
@@ -141,7 +141,7 @@ const menuData = [
         category: 'salad',
         price: 22,
         description: 'سلطة يونانية بالجبنة البيضاء والزيتون الأسود',
-        image: 'assets/images/greek_salad.svg'
+        image: 'assets/images/greek_salad.jpg'
     },
     {
         id: 18,
@@ -149,7 +149,7 @@ const menuData = [
         category: 'salad',
         price: 25,
         description: 'سلطة سيزر مع الدجاج المشوي وصلصة السيزر',
-        image: 'assets/images/caesar_salad.svg'
+        image: 'assets/images/caesar_salad.jpg'
     },
 
     // Beverages
@@ -159,7 +159,7 @@ const menuData = [
         category: 'beverage',
         price: 12,
         description: 'عصير برتقال طبيعي طازج من البرتقال الطازج',
-        image: 'assets/images/orange_juice.svg'
+        image: 'assets/images/orange_juice.jpg'
     },
     {
         id: 20,
@@ -167,7 +167,7 @@ const menuData = [
         category: 'beverage',
         price: 14,
         description: 'عصير مانجو استوائي منعش',
-        image: 'assets/images/mango_juice.svg'
+        image: 'assets/images/mango_juice.jpg'
     },
     {
         id: 21,
@@ -175,7 +175,7 @@ const menuData = [
         category: 'beverage',
         price: 10,
         description: 'ليموناضة منعشة بالنعناع الطازج',
-        image: 'assets/images/lemon_mint.svg'
+        image: 'assets/images/lemon_mint.jpg'
     },
     {
         id: 22,
@@ -183,7 +183,7 @@ const menuData = [
         category: 'beverage',
         price: 8,
         description: 'شاي عربي تقليدي بالنعناع الطازج',
-        image: 'assets/images/tea_mint.svg'
+        image: 'assets/images/tea_mint.jpg'
     },
     {
         id: 23,
@@ -191,7 +191,7 @@ const menuData = [
         category: 'beverage',
         price: 10,
         description: 'قهوة عربية أصيلة بنكهة الهيل',
-        image: 'assets/images/arabic_coffee.svg'
+        image: 'assets/images/arabic_coffee.jpg'
     },
     {
         id: 24,
@@ -199,7 +199,7 @@ const menuData = [
         category: 'beverage',
         price: 15,
         description: 'كابتشينو إيطالي فاخر',
-        image: 'assets/images/cappuccino.svg'
+        image: 'assets/images/cappuccino.jpg'
     },
 
     // Desserts
@@ -209,7 +209,7 @@ const menuData = [
         category: 'dessert',
         price: 20,
         description: 'كنافة ذهبية مع الجبن والقطر والفستق الحلبي',
-        image: 'assets/images/kunafa.svg'
+        image: 'assets/images/kunafa.jpg'
     },
     {
         id: 26,
@@ -217,7 +217,7 @@ const menuData = [
         category: 'dessert',
         price: 18,
         description: 'بقلاوة محشوة بالفستق والعسل',
-        image: 'assets/images/baklava.svg'
+        image: 'assets/images/baklava.jpg'
     }
 ];
 
